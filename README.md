@@ -1,6 +1,6 @@
 # Hi, I'm Raad
 
-I'm a full-stack software engineer and team lead in Amman, Jordan. I build business systems that bring customer data, calls, messages and reports together.
+I'm a full-stack software engineer in Amman, Jordan. I build business systems that bring customer data, calls, messages and reports together.
 
 **I work with:** Kotlin Multiplatform, Ktor, PHP/Laravel, React, Python, PostgreSQL, MySQL, Docker
 
